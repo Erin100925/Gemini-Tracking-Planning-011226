@@ -203,7 +203,11 @@ export const I18N = {
       risks: "Risk Heatmap",
       deps: "Dependencies"
     },
-    jackpot: "Spin for Style"
+    jackpot: "Spin for Style",
+    edit: "Edit Plan",
+    save: "Save Changes",
+    download: "Download Report",
+    editMode: "Editing Mode Active"
   },
   tc: {
     title: "AI 代理協調器",
@@ -219,6 +223,10 @@ export const I18N = {
       risks: "風險熱圖",
       deps: "依賴關係"
     },
-    jackpot: "旋轉風格"
+    jackpot: "旋轉風格",
+    edit: "編輯計畫",
+    save: "儲存變更",
+    download: "下載報告",
+    editMode: "編輯模式已開啟"
   }
 };
